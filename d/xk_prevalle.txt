@@ -1,0 +1,22 @@
+@xk_prevalle|42.0|20.8|xk|Prevallë
+Motel Lovac|h||12||||1um|1pp|o
+Abi Green Hotel|h||||||1ed|vz|o
+Brezovica Hotel & Spa|h||||||1jn|1mh|o
+Hotel Breza|h|||Nemanjiča 46|||1pv|1kp|o
+Hotel Molika Brezovicë|h||||||1ei|1t6|o
+Hotel Narcis|h||||||1pq|1k9|o
+Hotel Partizan|h||||||1ep|1ss|o
+Hotel ROK|h||||||1pl|1kp|o
+Hotel Restaurant STAR|h||||||1di|vz|o
+Hotel Sharri|h|||Prizren-Doganaj|||1e5|xf|o
+Karpa Motel Restaurant|h||||||1v1|1pj|o
+Kompleksi Turistik Galaktika|mh||||||1cm|192|o
+Krojet Restaurant Hotel|h||||||1bm|19h|o
+Sharra|mo||||||1c7|195|o
+Woodland Hotel|h||||||1ea|1sm|o
+Yjet e Sharrit|h||||||1dh|187|o
+Jaha Residence|ap||||||1dc|18x|mo
+Prevalla Sunset Apartments|ap|||Karafili i Gurit 34|||1da|191|mo
+Vila Deja Vu|ap|||Rruga e Brezovicës|||1kt|1m7|mo
+Villa Doni|ap||||||1j7|1nh|mo
+Villa GASHI|ap||||||1hv|1n2|mo

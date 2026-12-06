@@ -1,0 +1,23 @@
+@xk_gjurakoc|42.4|20.3|xk|Gjurakoc
+Art-Nis|h||20|Dëshmorët e Kombit 1|31020||2ip|1cn|o
+Hotel Galateo|h||||||1jy|25a|o
+Hotel Nora|h||||||1hm|22a|o
+Hotel Park|h|||Dëshmorët e Kombit|||2io|1cm|o
+Motel Benita|mo||||||1gl|26m|o
+Motel Pisha|mo||||||1ti|208|o
+Ton Mataj|mh||||||1mv|2ap|o
+kopiliq|mh||||||2hn|31y|o
+sharan|ah||||||2du|2ti|o
+Besnik Hoti|ap||||||1gc|23z|mo
+Engjell Gjinaj|ap|||Bekim Fehmiu|||1p8|2bb|mo
+Fidanishtja Arbri|ch||||||23o|1iy|mo
+Halil Morina|ap||||||1f2|29e|mo
+Hysen Kalludra|ap|||4 Prilli|||1gp|26l|mo
+Labinot Gashi|ap|||Ramiz Gashi|||153|2h7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e4|369|mo
+Market Bubreci|ap||||||1ky|285|mo
+Mhill Qeta|ap|||Çajupi|||282|268|mo
+Qamil Smajl Gashi|ap||||||151|2h7|mo
+Qerim Smajl Gashi|ap|||Ramiz Gashi|||153|2gy|mo
+Sali Bajram Gashi|ap|||Ramiz Gashi|||158|2go|mo
+Sami Gashi|ap|||Ramiz Gashi|||159|2gq|mo

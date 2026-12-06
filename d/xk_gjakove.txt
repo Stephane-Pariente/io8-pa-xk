@@ -1,0 +1,54 @@
+@xk_gjakove|42.1|20.3|xk|Gjakovë
+Miguna|h||42|Adem Jashari|||276|124|o
+Hotel Jakova|h|3|19|Migjeni 50|50000||23p|12k|o
+Conti|h||6||||22f|11j|o
+Hostel F|ah||3|Ismail Efendiu 4|50000||25e|z0|o
+12|h||||||26p|102|o
+Amsterdam|h||||||28e|124|o
+Ari|h||||||23u|12j|o
+Ari|h||||||25t|zb|o
+Besnik Bardhi Niki|mh||||50000||23w|108|o
+Bujtina 1897 GH|mh||||||26n|ya|o
+Esra Palace|h|||Uçk 458|||29t|2mc|o
+Gegë|mo||||||263|z7|o
+Guesthouse Bujtina Zhaveli|mh||||||26o|y1|o
+Guri i Zi|mo||||||3dj|20y|o
+Hill Premium|h||||||2a9|vs|o
+Hotel Kosova|h||||||1wz|22d|o
+Hotel La Villa|h|||Nikollë Kaçorri|50000||212|y7|o
+Hotel Pashtriku|h||||||26t|zs|o
+Hotel President|h|||Veslli Klark|50000||28x|131|o
+Hotel Roma|h|||Tirana|||25g|13f|o
+Hotel Çarshia e Jupave|h|||Ismail Qemali 9|50000||269|ze|o
+JAHA Motel|mo||||||2az|2mw|o
+Kulla Dula|ah||||||24d|110|o
+Kulla e Sahatit|h||||||261|zh|o
+Metropol|h||||||294|ym|o
+Motel|h||||||2ch|uw|o
+Motel Drini|mo||||||3do|219|o
+Niki-S Group|mo|2|||||2bl|12l|o
+Noir|h|||Ganimete Tërbeshi 7|||24w|10r|o
+Qarshia e Jupave|h||||||26a|ze|o
+SWISS Hotel|h|||Rahovec 139|||202|24o|o
+Saraç-hane|mh||||||25n|za|o
+Shqip|h||||||25u|z8|o
+Villa Doni|mo||||||23q|14g|o
+Appartement touristique (nom non renseigné)|ap||||||261|10r|mo
+Appartement touristique (nom non renseigné)|ap||||||1m7|145|mo
+Appartement touristique (nom non renseigné)|ap||||||1ap|1f0|mo
+Besnik Bardhi|ap||||50000||23w|108|mo
+Dina T|ap||||||226|2cr|mo
+Hajdar Dem Gashi|ap|||Binak Gashi|||3c3|2h9|mo
+Hamdi Morina|ap|||Ahmet Gashi|||3eg|2cd|mo
+Hysen Isni Gashi|ap|||Çaush Morina|||3eg|2bk|mo
+Hôtel (nom non renseigné)|h||||||29m|zy|mo
+Hôtel (nom non renseigné)|h||||||25v|z8|mo
+Lirim Berisha|ap|||Bedri Berisha|||3f2|26g|mo
+Pandora|ap|||Marin Barleti 94|50000||26q|116|mo
+Qamil Abaz Berisha|ap|||Ramiz e Musli Berisha|||3c1|2dh|mo
+Qamil Hysen Berisha|ap|||Ramiz e Musli Berisha|||3cb|2c9|mo
+Qerkin Selim Gashi|ap|||Agim Gashi|||3dw|2ga|mo
+Teqeja e Halvetive-Shejh Ali Lala|ap|||Gjergj Fishta 46|50000||23u|14w|mo
+Zemrak Morina|ap|||Ahmet Gashi|||3ee|2cb|mo
+Zona|ap||||||3dt|2c3|mo
+liqeni radoniqit|ap||||||2po|yp|mo

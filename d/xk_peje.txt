@@ -1,0 +1,108 @@
+@xk_peje|42.2|19.9|xk|Pejë
+Hotel Magra Austria|h||30|Demë Bogu|30000||49e|17t|o
+Te Liqeni|h||11|Kuqishte|30000||3q1|1f9|o
+Doa Boutique Hotel|h||8|Ahmet Gjikolli 30|30000||3ka|30z|o
+Bora|ah||7|Jakup Ferri 24|30000||3ig|2z8|o
+Alpine House Ranch|mh|||Zatra|30000||3ho|2w2|o
+Antika|h||||||3a6|34g|o
+Apartment Hostel - near bus station|ah|||Ymer Prizreni Kulla A nr 18|30000||3lp|34c|o
+Ariu|mh|||Reka e Allages|30000||42j|1zd|o
+Art Design 2|mh|||Reka e Allages|30000||3z2|1y1|o
+B+|h||||||3kc|31u|o
+Benelux Hotel|h||||||3jx|2z4|o
+Berati|mh|||Boge, Rugove|30000||465|16j|o
+Central Hostel|ah|||Eliot L. Engel|30000||3ji|30x|o
+Grand Hotel Belushi|h||||||49u|19h|o
+Gurra|mh|||Shtupeq i Madh|30000||3tc|21t|o
+Hostel Jusaj Glob|h|||Papa Klimenti XI|||3k4|349|o
+Hostel Sarac|ah|||Vëllezërit Bakir e Adem Gjuka 22|30000||3is|30l|o
+Hotel Cardak|h|||Mbretëresha Teutë|30000||3jy|30l|o
+Hotel Dona|h|||Rruga e Vilsonit|||3jn|34e|o
+Hotel Dukagjini|h|5|||||3ji|308|o
+Hotel Gold|h|||Mbretëresha Teutë|30000||3jy|30y|o
+Hotel Gryka|h||||||3tr|20d|o
+Hotel HANI|h||||||3s2|241|o
+Hotel Jusaj|h||||||3k2|34a|o
+Hotel Panorama|h||||||3uh|21z|o
+Hotel Peja|h||||||3jr|2zp|o
+Hotel Rugova Camp|h|||Rugove|30000||3tn|1zv|o
+Hotel Semitronix|h|||Mbretëresha Teutë|30000||3k9|325|o
+Hotel lindi|h||||||1lo|2kc|o
+Jusaj Glob|h||||||3pe|379|o
+King Hotel|h||||||3aw|34n|o
+Kuint|h|||Azem Lukaj|30000||3mw|35w|o
+Minir Goska|mh|||Uesli Klark|30000||3ka|2zm|o
+Motel Antika|mo|||Rruga e Rozhajes|30000||3ul|39d|o
+Motel Lotus|mo||||||3d9|2zk|o
+Mrizi Alp|h||||||49s|175|o
+Mulliri|mh|||Drelaj, Rugove|30000||3t6|1im|o
+Oda e Junikut|h|||Junik|30000||24s|34d|o
+Panorama|mh|||Reka e Allages|30000||43m|1zh|o
+Peja INN|h||||||3ou|38j|o
+Potguri|mo||||||3ug|39i|o
+Pro Ski|mh|||Bogë, Rugovë|30000||46h|176|o
+Pro Ski|h||||||48i|18b|o
+Pushimorja Hajla|mh||||||44u|20r|o
+Pyle Inn|ah||||||3la|2wn|o
+Qendra Turistike Koshare|h|||Beteja e Kosharës 384|||1zo|2nb|o
+Rio de Janeiro|h|||Tranzit, Decan|30000||2nd|33f|o
+Rudi A&G Complex|mh|||Boge, Rugove|30000||465|16t|o
+Rudi Group|mh|||Boge, Rugove|30000||467|16q|o
+Rugova Resort|h||||||41w|1zo|o
+Safari Hostel|ah||||||3k2|2yq|o
+Seraphine Plaza|h|4||Enver Hadri|30000||3k3|2zu|o
+Shpija Nikajve|mh||||||3jr|34i|o
+Shtepia e Almedinit|mh|||Gavrill Dara 12|30000||3jx|360|o
+Skiing School Dardani|h|||Boge, Rugove|30000||467|16n|o
+Sky Hostel|ah||||||3iz|2ze|o
+Soliteri|h|||Adem Jashari 1|||3ki|32g|o
+Stone Bridge Hotel|h|||Lidhja e Pejës 6|30000||3jg|315|o
+Swiss Hotel "Shala Group"|h||||||3il|311|o
+Town Hostel|ah|||Enver Hadri 71|30000||3k6|2zm|o
+Villa Kujta Rugovë|h||||||3sw|24c|o
+Villa ne Lagjen e Kaprojve|mh|||Reka e Allages|30000||3z1|1y6|o
+Bashksia ISLAME TE KULLA E PASHES|ap||||||3je|31h|mo
+Bibita Pech|ap||||||3s7|3bq|mo
+Dea Apartments - Peja|ap|||Dan Bekaj 8|30000||3l5|2xq|mo
+Debani i Malesorit|ch||||||3mg|1iz|mo
+Dugoja e 1 erove|ap||||||3jx|34a|mo
+Dugoja e SHAKES TOPALLICES|ap||||||3ii|39a|mo
+Familja Rexha|ap||||||1hs|320|mo
+Gorenje|ap||||||3il|358|mo
+Hôtel (nom non renseigné)|h||||||3uj|39q|mo
+Hôtel (nom non renseigné)|h||||||3ou|38i|mo
+Hôtel (nom non renseigné)|h||||||3il|311|mo
+Ish ambulanta e ISLAM HUSAJ|ap||||||3id|3ag|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3k9|2zn|mo
+Moteli|ap||||||3if|35f|mo
+Pax Villa|ch||||||445|20d|mo
+Pllaci i BASHKIM BALOKU|ap||||||3hw|3an|mo
+Pushimore Leo|ch||||||434|1zp|mo
+Pushkajt|ap||||||3jf|3a0|mo
+Qepabtorja e MUSA BLAKES XAJES|ap||||||3jx|31t|mo
+Qyshki|ap||||||3ja|3gy|mo
+Ruga e adem zeksyles|ap||||||3ij|37i|mo
+Rugov|ap||||||3ka|2rp|mo
+Shaban TOQANI|ap||||||3j0|342|mo
+Shpija E Remzi Qerkinaj|ap|||Mic Sokoli 10|30000||3jf|33x|mo
+Shpija e|ap||||||3ih|39q|mo
+Shpija e BEKIM BALOKUT|ap||||||3hv|3av|mo
+Shpija e FLAMURIT|ap||||||3il|3a7|mo
+Shpija e GENC KONDIROLLIT|ap||||||3j2|33l|mo
+Shpija e ISLAM HUSAJ|ap||||||3i4|3al|mo
+Shpija e JONUZ STUDENICES|ap||||||3i1|3aa|mo
+Shpija e RUZHDI ZHARES|ap||||||3j3|33g|mo
+Shpija e SAMI CAMES|ap||||||3j3|33c|mo
+Shpija e halimes husaj|ap||||||3i7|3aj|mo
+Shpija e shpetim balokut|ap||||||3hx|3aq|mo
+Shpija e xhixhit neshes|ap||||||3kk|31y|mo
+Shpija e ymerit iberdemaj|ap||||||3ii|39i|mo
+Shpika e gëzim balokut|ap||||||3hy|3aj|mo
+Shpoja e ymer husaj|ap||||||3ii|3ae|mo
+Vila Tigani|ap||||||3jj|2ve|mo
+Villa Noari - Shkrel|ap||||||47h|1af|mo
+Villa VALDETI|ap|||Peaks of the Balkans|30000||3zj|1gf|mo
+Xhavit TULLLECI|ap||||||3iy|34h|mo
+ZEN Apartments|ap||||||3oh|36u|mo
+n'Mal|ch||||||41o|1y2|mo
+shtepija e Florim Qeles|ap|||Afrim Gjuraj 24|||3p9|362|mo

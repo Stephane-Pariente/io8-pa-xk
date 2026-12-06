@@ -1,0 +1,34 @@
+@xk_mitrovica|42.7|20.5|xk|MItrovica
+Bb|h||||||1ib|2tp|o
+Dy Luan|h||||||1qd|1dv|o
+Familja TAHIRI|mh||||||1ed|2sx|o
+Hotel Ador|h||||||1hr|2sh|o
+Hotel Dardani|h||||||1br|312|o
+Hotel Dodona|h||||||1yz|3ut|o
+Hotel North City|h||||||1i0|2t8|o
+Hotel Palace & SPA|h||||||1c3|31a|o
+Hotel Park|h|2|||||1cm|2tg|o
+Hotel Trepça|h||||||1fu|2xw|o
+Hotel Trojka|h||||||1lm|2mp|o
+Mitromont|mo||||||1gn|2wx|o
+Motel Egzoni|mo|||Mbreti Agron|40000||1bf|311|o
+Motel Genti|mo||||||1dg|2tn|o
+Motel Jaffa|mo||||||1de|2to|o
+Motel Mitrovica|mo||||||1ga|2ue|o
+Motel NITI|mo|||Motel Niti|40000||1bs|31g|o
+Rajska banja|h||||||23x|26l|o
+Xhamia e Çabrës|mh||||||1kb|23j|o
+Xhyli Home|mh||||||1o7|33b|o
+A6|ap|||Evlia Çelebi 14|40000||1gn|2ux|mo
+Dakaj Residence|ap||||||1f0|2t5|mo
+Familja GJOSHAJ|ap|||Muje Krasniqi|||1ee|2sm|mo
+Hôtel (nom non renseigné)|h||||||1ls|1kj|mo
+Latif Osmani|ap|||Mbreti Agron 95|||19x|344|mo
+Motel (nom non renseigné)|mo||||||1pq|1ef|mo
+Peci Resident|ap||||||1h5|2w1|mo
+Shtepia|ap||||||19a|3e2|mo
+Shtëpia e Kenit|ap|||Merije Shllaku|40000||1gu|2vm|mo
+Te Xhaxhi|ap||||||1kn|23x|mo
+adi rahov|ap||||||1p6|2z5|mo
+terminal mitrovica|ap||||||1i9|2vo|mo
+universe kosove|ap||||||1gk|2v3|mo

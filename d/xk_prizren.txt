@@ -1,0 +1,89 @@
+@xk_prizren|41.8|20.4|xk|Prizren
+Theranda Hotel|h|4|90|Adem Jashari|20000||35w|2ms|o
+Hotel OK|h||53||||3hs|2v9|o
+Classic Hotel|h||46||||35p|2m7|o
+Avdissons Hotel|h||36|Rexhai Surroi 55|20000||35j|2m8|o
+Hotel T&A|h|4|27|Enver Hadri 19|20000||3cl|2is|o
+Hotel Triumf|h||15|Shuaip Spahiu 19|20000||35p|2m0|o
+Hattusa Hostel|ah||4|Marin Barleti 9|||35j|2n1|o
+Hostel M99|ah||3|Remzi Ademaj 28|20000||35v|2ly|o
+Antika|h||||||356|2m2|o
+Arra Hostel|ah|||Nuri Sherifi 8|||35j|2n8|o
+Bashkim Bytyqi|mh|||Beteja e Pashtrikut|20000||3f8|2do|o
+Bruti|h||||||37r|2ni|o
+Bujtina Nora|mh||||||3ox|1pq|o
+Bujtina Oltas|h||||||35g|2m1|o
+Central Hotel|h||||||35k|2m5|o
+Centrum|h|||Sezai Surroi|||35g|2m7|o
+City Hotel|h||||||37x|2m5|o
+Cleon|h|||Shuaip Spahiu 31|||35r|2lq|o
+Dardania Royal|h||||||3d4|2qx|o
+Driza's House - Hostel|ah|||Remzi Ademaj 8|20000||35y|2m5|o
+Familja Omaj|mh||||||2uu|1nn|o
+Fjiorr|h||||||361|2mh|o
+Galaxy Palace|h||||||3e4|2ry|o
+Hostel|h|||remzi ademaj|||35v|2m9|o
+Hostel Beni|ah|||Ismet Jashari Kumanova|||351|2ly|o
+Hostel URA|ah|||Rexhai Surroi 34|||35n|2m4|o
+Hotel "Abi"|h||||||37c|2k8|o
+Hotel Albes|h||||||3k6|2x2|o
+Hotel Alvida|h||||||368|2jg|o
+Hotel Arxhena|h||||||19w|2ee|o
+Hotel Estrada|h||||||3ts|339|o
+Hotel In Time|h||||||365|2l6|o
+Hotel In Time|h||||||35v|2km|o
+Hotel Kristal Palace|h||||20000||3hc|2cx|o
+Hotel MEKA|h||||||20q|1yi|o
+Hotel Nafron|h||||||3gi|2g0|o
+Hotel OFERTA De Luxe|h|||107|20000||3f0|2bb|o
+Hotel Park Plaza|h||||||4m7|1y4|o
+Hotel Pavaresia|h||||||39t|2pf|o
+Hotel Restaurant Mulliri me Erë|h||||||3o2|1gz|o
+Hotel Xhema|h||||||3aw|2qy|o
+Hyska Palace|h||||||3f8|2r3|o
+Jelicë|h||||||13b|265|o
+Joana|h||||||37m|2nn|o
+Kaçinari|h||||||35i|2m6|o
+Kosova-4|h||||||3z7|1em|o
+Kucica-Silojca|ah||||||1w9|2bq|o
+L'Hotel|h|||Pal Paluca|||35b|2m4|o
+Lakeside Hotel|h||||||2t2|19t|o
+Lika - A|h||||||45k|2h1|o
+Luxory Royal|h||||||3ex|2ss|o
+Monarch Boutique Hotel|h|||Adem Jashari|||35x|2n0|o
+Motel "Paris"|mo|||Sadik Rexha|20000||38z|2im|o
+Motel Dasho|mo|||kurtoica-groot|||147|22e|o
+Motel Piknik|mo||||||3n3|2z5|o
+My Hotel|h|||Adem Jashari 110|20000||36n|2mu|o
+Nam|h||||||35n|2mh|o
+ODA GuestHouse|ah|||Nuri Serifi Nenkala|||35j|2nf|o
+Premium Park|h|||Ekrem Rexha|20000||369|2im|o
+Prizren City Hostel|ah|||Iliaz Kuka 66|20000||35e|2lb|o
+Prizreni|h||||||35m|2mz|o
+Rio|h||||||354|2lv|o
+Saray|h||||||361|2mm|o
+Shenoll House|h||||||34r|2k9|o
+Trimi Adventure|h||||||35g|2nm|o
+Unum Events|h||||||4j6|1tl|o
+Venisi|h||||||35i|2m1|o
+Zani Hostel|ah||||||363|2k8|o
+Appartement touristique (nom non renseigné)|ap|||Mujo Ulqinaku 4|||3ar|2hk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3ci|2im|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h3|2cv|mo
+Banesa e Ylber Shabani|ap||||||38n|2k0|mo
+Blerim Naim Krasniqi|ap|||Bajram Shala|20000||377|2d8|mo
+Bojaxhiu|ap|||Nënë Tereza|22000||2a5|1wb|mo
+Burak|ap||||||3d8|2rv|mo
+Dini|ap||||||3a6|2g9|mo
+Hôtel (nom non renseigné)|h||||||3ji|2wx|mo
+Hôtel (nom non renseigné)|h||||||3b2|2qw|mo
+Hôtel (nom non renseigné)|h||||||3fk|2a8|mo
+Hôtel (nom non renseigné)|h||||||3gr|2id|mo
+Motel (nom non renseigné)|mo|||Ahmet Krasniqi|||37m|2ot|mo
+Paqa prizeren|ap||||||35s|2lg|mo
+Prend Ndue Prenkaj|ap||||||3o1|1op|mo
+Rruga Shehu|ch||||||2ws|21d|mo
+Silojca|ch||||||1w7|2bs|mo
+Tekno Trade|ap||||||399|2hp|mo
+qimi qimi|ap||||||2e4|2kp|mo
+tekno trade magacin|ap||||||37k|2gk|mo

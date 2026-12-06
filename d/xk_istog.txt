@@ -1,0 +1,9 @@
+@xk_istog|42.5|20.3|xk|Istog
+Hotel Shala|h||||||15y|su|o
+Hotel Trofta|h|||Bajram Gashi 63|31000||260|1eo|o
+Sheraton|h|||Lidhja e Pejës|31010||1no|121|o
+Thana|mo||||||tj|1nx|o
+Vranina|mo||||||132|y3|o
+Maison d'hôtes (nom non renseigné)|mh||||||25u|1eh|mo
+Motel (nom non renseigné)|mo||||||25m|1sz|mo
+istogi restaurant freskia|ap||||||27v|1g4|mo

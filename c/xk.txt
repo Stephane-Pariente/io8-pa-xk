@@ -1,0 +1,778 @@
+@xk_prishtine|42.5|20.9|xk|Prishtinë
+Hilton Prishtina|h|5|196|Tirana|10000||18g|1yd|o
+Hotel Parlament|h||33|Zejnel Salihu 33|10000||19z|224|o
+Hotel Opera|h||21|Fehmi Agani|||19c|20r|o
+Magra Austria Hotel & Resturant|h||8|Beteja e Kaçanollit 303|10000||1n6|22v|o
+Oda Hostel|ah||3|Zeki Shulemaja n.n|10000||198|21r|o
+Young Lord Hotel|h||3|Gazmend Zajmi 33|||17i|22w|o
+Suhareka|mh||2|Henry Dunant|10000||16e|20h|o
+Apartment Perla|mh|||Arben Xheladini 137|10000||1a6|1ya|o
+Batllava Premium Resort|h||||||2iz|381|o
+Bloom|h|||Luan Haradinaj 23|10000||195|20a|o
+Dog Hotel|h||||10000||1l6|2es|o
+Emery Hotel|h||||||18k|20q|o
+Etnomania|h|||Meto Bajraktari 12|10000||1af|211|o
+Evropa|h||||||sc|2bo|o
+Garden|h||||||13m|1vz|o
+Garden Downtown|h|||Meto Bajraktari 53|10000||1ah|213|o
+Golden Hotel Prishtina|h||||||155|20f|o
+Grand Hotel Prishtina|h|4||Garibaldi|10000||18f|209|o
+Guest House|mh|||Major Mehmet Bushi L-20/7|10000||15g|22g|o
+Guest House Velania|ah|||Xhemajl Berisha 34|||18q|24s|o
+Hotel 4 Llulla|h|||Bajram Kelmendi 3|||19g|21r|o
+Hotel Adria|h||||||18m|1x6|o
+Hotel Afa|h|4||Ali Kelmendi 15|||17p|22y|o
+Hotel Amazona|h|||Rruga Prishtine-MItrovice|10000||1st|1ay|o
+Hotel Ambasador|h|||Adrian Krasniqi|||18c|22j|o
+Hotel Begolli|h||||||1b6|21j|o
+Hotel Castel|h||||||1s9|1by|o
+Hotel City|h|3||Adrian Krasniqi 37|||18i|21z|o
+Hotel Denis|h||||||18n|1x3|o
+Hotel Glory|h||||||10q|1x7|o
+Hotel Guci|h||||||15x|243|o
+Hotel International Prishtina|h|4||Shkupi|10000||11f|1zs|o
+Hotel La Corte|h||||||18p|21o|o
+Hotel Ora|h||||||1ag|20z|o
+Hotel Prima|h|||Lidhja e Prizrenit|10000||1ao|20w|o
+Hotel Sara|h||||||1b6|21j|o
+Hotel Sirius|h|||Agim Ramadani|10000||18y|21q|o
+Hotel Square by MARGO|h|||Bulevardi Nëna Terezë|||191|214|o
+Iliria Hill Resort|h||||||31z|2r0|o
+Kusha|mh||||||16u|25r|o
+Leo's Apartment|ah||||||18e|20n|o
+Manami Hotel|h||||||19b|20u|o
+Mercure City|h||||||18y|1vb|o
+Motel Fontana|mo||||||11g|1xk|o
+Motel Premium|mo|||Ali Vitia|||123|1xd|o
+Motel Shpati|mo|||Kastrioti|||1dc|1o7|o
+Museum Hotel|h|||Zija Prishtina|||1an|229|o
+My home away|h|||Afrim Loxha 27/|10000||1a8|236|o
+Newborn Center Hostel|ah||||||19b|213|o
+Objekti banesor "Princesha"|mh|||Muharrem Fejza 1-2-3|10000||14r|26c|o
+Princi i Arberit|h|||Asllan Pireva|||1hc|21p|o
+Prishtina BackPackers Hostel|ah|||Haxhi Zeka 3|10000||1an|22r|o
+Prishtina Center Hostel|ah|||Bulevardi Nëna Tereze 14/5|10000||19a|213|o
+Shesh|ah||||||18t|20i|o
+Star Hill|h||||||11t|1y0|o
+Super Central|ah||||||18d|20k|o
+Swiss Diamond Hotel Prishtina|h|5|||10000||197|21a|o
+Villat Lisi|h|||Ismet Tahiri|||1ys|32o|o
+banesa|mh||||10000||16u|23w|o
+banesa|mo||||||14k|25e|o
+banesa|mh||||||146|249|o
+shaban vitia|mh||||||15r|3in|o
+Ajani & Adami SH.P.K|ap|||Mark Isaku|10000||1ad|20i|mo
+Alko Group|ap||||||15b|263|mo
+Alko Group 1|ap|||Ndue Përlleshi|||15i|24r|mo
+Alko Grupi i ri|ap||||||156|24t|mo
+Ambeltore te HYLA|ap||||||16i|237|mo
+Apartmet Nesi|ap|||Svetozar Markoviç 6|10000||19h|221|mo
+Appartement touristique (nom non renseigné)|ap||||||1b3|22h|mo
+Appartement touristique (nom non renseigné)|ap|||Ali Vitia|||121|1xw|mo
+Appartement touristique (nom non renseigné)|ap||||||152|23l|mo
+Appartement touristique (nom non renseigné)|ap||||10000||16w|213|mo
+Appartement touristique (nom non renseigné)|ap||||||13u|25u|mo
+Appartement touristique (nom non renseigné)|ap|||Opoja 31|||190|217|mo
+Appartement touristique (nom non renseigné)|ap|||Muharrem Fejza|||14m|26w|mo
+Appartement touristique (nom non renseigné)|ap|||Gjon Serreqi 202|10000||1ck|1zp|mo
+Appartement touristique (nom non renseigné)|ap||||||13j|21x|mo
+Appartement touristique (nom non renseigné)|ap||||||19r|1yw|mo
+Appartement touristique (nom non renseigné)|ap||||||15s|20z|mo
+Arsa|ap|||Bedri Shala|10000||17z|23c|mo
+Arti Group|ap|||Vicianum 214|10000||18b|1x8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||14m|1ya|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Lidhja e Prizrenit 65|||1b4|21q|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||13f|232|mo
+Avenue Apartments|ap|||Tringë Smajli 22/7|10000||18z|21f|mo
+Banesat e Fitores|ap||||||12w|1y5|mo
+Blloku 7 H1|ap||||||16r|24f|mo
+Bujar Fetahu|ap|||Isa Kastrati 268|||17t|273|mo
+Byrektore|ap||||||15d|204|mo
+C3|ap|||Ymer Aliu|||140|1yx|mo
+Dietal|ap||||||149|24b|mo
+Elen Kosove|ap||||||17p|24p|mo
+Enver Imeri|ap||||||12w|23w|mo
+Erdal Panduklu Residence|ap|||Meto Bajraktari|||1af|216|mo
+FFB-Trade|ap|||Bedri Shala|||181|22r|mo
+Hoxha Invest Group|ap||||||156|268|mo
+Hoxha invest group 2|ap||||||15d|26b|mo
+Kent Apartments|ap||||||19r|22d|mo
+KeyPristina Apartments|ap||||||18f|215|mo
+Kishnica|ap|||Prishtinë-Gjilan|||rz|2gd|mo
+Kompeksi Prishtina e Re|ap|||Korabi|10000||12b|210|mo
+Kompleksi Arseko|ap|||Faton Shabani|||14c|26k|mo
+Kompleksi FOLEJA|ap|||Malush Kosova|||13a|23n|mo
+Kompleksi Famis|ap||||||17s|26o|mo
+Kompleksi Rrezja|ap|||Ibe Palikuqi|||175|273|mo
+Kulla e Muhagjerve|ap|||Jashar Salihu|||185|23c|mo
+Luxury-Comfor-Clean&Safe Apartment|ap|||Bajram Curri 36|10000||1a5|1yu|mo
+Model Sllovenia|ap||||||130|1xv|mo
+Model Slovenia|ap||||||12p|1xj|mo
+Motel (nom non renseigné)|mo||||||1dj|1nh|mo
+Motel (nom non renseigné)|mo||||||1db|1o5|mo
+Muratori|ap||||||143|240|mo
+Niti-N|ap||||||13z|2bl|mo
+Objekti 1|ap|||Rifat Berisha|||17j|258|mo
+Objekti 10|ap||||||17n|25y|mo
+Objekti 11|ap|||Xheladin Hana 11|||17k|25z|mo
+Objekti 12|ap|||Xheladin Hana 12|||17h|25z|mo
+Objekti 2|ap||||||17b|259|mo
+Objekti 3|ap||||||17l|25c|mo
+Objekti 37|ap|||Xheladin Hana 37|||17q|262|mo
+Objekti 39|ap||||||17w|26h|mo
+Objekti 41|ap|||Ali Sokoli 41|||17r|26j|mo
+Objekti 5|ap||||||17n|25i|mo
+Objekti 7|ap||||||17p|25m|mo
+Objekti 8|ap||||||17l|25s|mo
+Objekti 9|ap||||||17h|25u|mo
+Ontexi 1|ap|||Mehmet Gradica|||15o|22v|mo
+Ontexi 2|ap|||Arianit Berisha|||15u|22z|mo
+PRISTINA APARTMENT NESI (whatsapp +38344155664)|ap|||Svetozar Markoviç 6|10000||19g|221|mo
+Pozhegu Brothers (EMSHIR)|ap|||Rexhep Krasniqi|||141|1xn|mo
+Prado Apartments|ap|||Sylejman Delvina|||1az|20s|mo
+Pristina City Apartments|ap||||||1aw|1zs|mo
+Pristina Elite Apartments|ap|||Sylejman Vokshi 50|10000||18k|20t|mo
+Puhiza 2|ap|||Shkupi|||12f|20g|mo
+Sfarça family|ap||||||1br|21k|mo
+Shpija e RAMUSHIT|ap||||||1a4|1ye|mo
+Slovenia Model|ap|||Sicilia|||12f|1xl|mo
+Spitali klinika e kirurgjis torakale|ap||||||141|215|mo
+Standart Plus Banesat|ap|||ahmet korenica|||152|24l|mo
+U1|ap|||Egnatia 2|||16l|20o|mo
+Ulpiana A6|ap||||||16r|20a|mo
+Ulpiana C15|ap||||||169|20f|mo
+Ulpiana C3|ap||||||16e|204|mo
+Ulpiana C4|ap||||||16c|209|mo
+Ulpiana C5|ap||||||169|20d|mo
+Ulpiana U1|ap||||||16p|20o|mo
+Ulpiana a4|ap||||||16w|20h|mo
+Ulpiana a5|ap||||||16v|20m|mo
+Ulpiane C13|ap||||||15g|1zx|mo
+VG Construction|ap||||||170|25v|mo
+Varri i Babes|ap||||||1df|1x9|mo
+Villat|ap||||||2gg|3e4|mo
+Vita|ap|||Orllan - Bërvenik|||2gi|3e5|mo
+Vllezrit Asllani (Mrapa Pavarsis)|ap|||Astrit Rrushi|||149|252|mo
+banesa e urimit|ap||||||15m|20v|mo
+c15|ap||||||16c|20q|mo
+c3|ap||||||16d|204|mo
+c4|ap||||||16a|208|mo
+c5|ap||||||166|20c|mo
+esa plaza|ap||||||18h|22v|mo
+first solution ingram micro|ap||||||1a9|20e|mo
+ontexi home|ap|||mehmet gradica|||15s|22z|mo
+parkingu 1|ap||||||160|24p|mo
+ulpiana C12|ap||||||15p|1zx|mo
+@xk_peje|42.2|19.9|xk|Pejë
+Hotel Magra Austria|h||30|Demë Bogu|30000||49e|17t|o
+Te Liqeni|h||11|Kuqishte|30000||3q1|1f9|o
+Doa Boutique Hotel|h||8|Ahmet Gjikolli 30|30000||3ka|30z|o
+Bora|ah||7|Jakup Ferri 24|30000||3ig|2z8|o
+Alpine House Ranch|mh|||Zatra|30000||3ho|2w2|o
+Antika|h||||||3a6|34g|o
+Apartment Hostel - near bus station|ah|||Ymer Prizreni Kulla A nr 18|30000||3lp|34c|o
+Ariu|mh|||Reka e Allages|30000||42j|1zd|o
+Art Design 2|mh|||Reka e Allages|30000||3z2|1y1|o
+B+|h||||||3kc|31u|o
+Benelux Hotel|h||||||3jx|2z4|o
+Berati|mh|||Boge, Rugove|30000||465|16j|o
+Central Hostel|ah|||Eliot L. Engel|30000||3ji|30x|o
+Grand Hotel Belushi|h||||||49u|19h|o
+Gurra|mh|||Shtupeq i Madh|30000||3tc|21t|o
+Hostel Jusaj Glob|h|||Papa Klimenti XI|||3k4|349|o
+Hostel Sarac|ah|||Vëllezërit Bakir e Adem Gjuka 22|30000||3is|30l|o
+Hotel Cardak|h|||Mbretëresha Teutë|30000||3jy|30l|o
+Hotel Dona|h|||Rruga e Vilsonit|||3jn|34e|o
+Hotel Dukagjini|h|5|||||3ji|308|o
+Hotel Gold|h|||Mbretëresha Teutë|30000||3jy|30y|o
+Hotel Gryka|h||||||3tr|20d|o
+Hotel HANI|h||||||3s2|241|o
+Hotel Jusaj|h||||||3k2|34a|o
+Hotel Panorama|h||||||3uh|21z|o
+Hotel Peja|h||||||3jr|2zp|o
+Hotel Rugova Camp|h|||Rugove|30000||3tn|1zv|o
+Hotel Semitronix|h|||Mbretëresha Teutë|30000||3k9|325|o
+Hotel lindi|h||||||1lo|2kc|o
+Jusaj Glob|h||||||3pe|379|o
+King Hotel|h||||||3aw|34n|o
+Kuint|h|||Azem Lukaj|30000||3mw|35w|o
+Minir Goska|mh|||Uesli Klark|30000||3ka|2zm|o
+Motel Antika|mo|||Rruga e Rozhajes|30000||3ul|39d|o
+Motel Lotus|mo||||||3d9|2zk|o
+Mrizi Alp|h||||||49s|175|o
+Mulliri|mh|||Drelaj, Rugove|30000||3t6|1im|o
+Oda e Junikut|h|||Junik|30000||24s|34d|o
+Panorama|mh|||Reka e Allages|30000||43m|1zh|o
+Peja INN|h||||||3ou|38j|o
+Potguri|mo||||||3ug|39i|o
+Pro Ski|mh|||Bogë, Rugovë|30000||46h|176|o
+Pro Ski|h||||||48i|18b|o
+Pushimorja Hajla|mh||||||44u|20r|o
+Pyle Inn|ah||||||3la|2wn|o
+Qendra Turistike Koshare|h|||Beteja e Kosharës 384|||1zo|2nb|o
+Rio de Janeiro|h|||Tranzit, Decan|30000||2nd|33f|o
+Rudi A&G Complex|mh|||Boge, Rugove|30000||465|16t|o
+Rudi Group|mh|||Boge, Rugove|30000||467|16q|o
+Rugova Resort|h||||||41w|1zo|o
+Safari Hostel|ah||||||3k2|2yq|o
+Seraphine Plaza|h|4||Enver Hadri|30000||3k3|2zu|o
+Shpija Nikajve|mh||||||3jr|34i|o
+Shtepia e Almedinit|mh|||Gavrill Dara 12|30000||3jx|360|o
+Skiing School Dardani|h|||Boge, Rugove|30000||467|16n|o
+Sky Hostel|ah||||||3iz|2ze|o
+Soliteri|h|||Adem Jashari 1|||3ki|32g|o
+Stone Bridge Hotel|h|||Lidhja e Pejës 6|30000||3jg|315|o
+Swiss Hotel "Shala Group"|h||||||3il|311|o
+Town Hostel|ah|||Enver Hadri 71|30000||3k6|2zm|o
+Villa Kujta Rugovë|h||||||3sw|24c|o
+Villa ne Lagjen e Kaprojve|mh|||Reka e Allages|30000||3z1|1y6|o
+Bashksia ISLAME TE KULLA E PASHES|ap||||||3je|31h|mo
+Bibita Pech|ap||||||3s7|3bq|mo
+Dea Apartments - Peja|ap|||Dan Bekaj 8|30000||3l5|2xq|mo
+Debani i Malesorit|ch||||||3mg|1iz|mo
+Dugoja e 1 erove|ap||||||3jx|34a|mo
+Dugoja e SHAKES TOPALLICES|ap||||||3ii|39a|mo
+Familja Rexha|ap||||||1hs|320|mo
+Gorenje|ap||||||3il|358|mo
+Hôtel (nom non renseigné)|h||||||3uj|39q|mo
+Hôtel (nom non renseigné)|h||||||3ou|38i|mo
+Hôtel (nom non renseigné)|h||||||3il|311|mo
+Ish ambulanta e ISLAM HUSAJ|ap||||||3id|3ag|mo
+Maison d'hôtes (nom non renseigné)|mh||||||3k9|2zn|mo
+Moteli|ap||||||3if|35f|mo
+Pax Villa|ch||||||445|20d|mo
+Pllaci i BASHKIM BALOKU|ap||||||3hw|3an|mo
+Pushimore Leo|ch||||||434|1zp|mo
+Pushkajt|ap||||||3jf|3a0|mo
+Qepabtorja e MUSA BLAKES XAJES|ap||||||3jx|31t|mo
+Qyshki|ap||||||3ja|3gy|mo
+Ruga e adem zeksyles|ap||||||3ij|37i|mo
+Rugov|ap||||||3ka|2rp|mo
+Shaban TOQANI|ap||||||3j0|342|mo
+Shpija E Remzi Qerkinaj|ap|||Mic Sokoli 10|30000||3jf|33x|mo
+Shpija e|ap||||||3ih|39q|mo
+Shpija e BEKIM BALOKUT|ap||||||3hv|3av|mo
+Shpija e FLAMURIT|ap||||||3il|3a7|mo
+Shpija e GENC KONDIROLLIT|ap||||||3j2|33l|mo
+Shpija e ISLAM HUSAJ|ap||||||3i4|3al|mo
+Shpija e JONUZ STUDENICES|ap||||||3i1|3aa|mo
+Shpija e RUZHDI ZHARES|ap||||||3j3|33g|mo
+Shpija e SAMI CAMES|ap||||||3j3|33c|mo
+Shpija e halimes husaj|ap||||||3i7|3aj|mo
+Shpija e shpetim balokut|ap||||||3hx|3aq|mo
+Shpija e xhixhit neshes|ap||||||3kk|31y|mo
+Shpija e ymerit iberdemaj|ap||||||3ii|39i|mo
+Shpika e gëzim balokut|ap||||||3hy|3aj|mo
+Shpoja e ymer husaj|ap||||||3ii|3ae|mo
+Vila Tigani|ap||||||3jj|2ve|mo
+Villa Noari - Shkrel|ap||||||47h|1af|mo
+Villa VALDETI|ap|||Peaks of the Balkans|30000||3zj|1gf|mo
+Xhavit TULLLECI|ap||||||3iy|34h|mo
+ZEN Apartments|ap||||||3oh|36u|mo
+n'Mal|ch||||||41o|1y2|mo
+shtepija e Florim Qeles|ap|||Afrim Gjuraj 24|||3p9|362|mo
+@xk_prizren|41.8|20.4|xk|Prizren
+Theranda Hotel|h|4|90|Adem Jashari|20000||35w|2ms|o
+Hotel OK|h||53||||3hs|2v9|o
+Classic Hotel|h||46||||35p|2m7|o
+Avdissons Hotel|h||36|Rexhai Surroi 55|20000||35j|2m8|o
+Hotel T&A|h|4|27|Enver Hadri 19|20000||3cl|2is|o
+Hotel Triumf|h||15|Shuaip Spahiu 19|20000||35p|2m0|o
+Hattusa Hostel|ah||4|Marin Barleti 9|||35j|2n1|o
+Hostel M99|ah||3|Remzi Ademaj 28|20000||35v|2ly|o
+Antika|h||||||356|2m2|o
+Arra Hostel|ah|||Nuri Sherifi 8|||35j|2n8|o
+Bashkim Bytyqi|mh|||Beteja e Pashtrikut|20000||3f8|2do|o
+Bruti|h||||||37r|2ni|o
+Bujtina Nora|mh||||||3ox|1pq|o
+Bujtina Oltas|h||||||35g|2m1|o
+Central Hotel|h||||||35k|2m5|o
+Centrum|h|||Sezai Surroi|||35g|2m7|o
+City Hotel|h||||||37x|2m5|o
+Cleon|h|||Shuaip Spahiu 31|||35r|2lq|o
+Dardania Royal|h||||||3d4|2qx|o
+Driza's House - Hostel|ah|||Remzi Ademaj 8|20000||35y|2m5|o
+Familja Omaj|mh||||||2uu|1nn|o
+Fjiorr|h||||||361|2mh|o
+Galaxy Palace|h||||||3e4|2ry|o
+Hostel|h|||remzi ademaj|||35v|2m9|o
+Hostel Beni|ah|||Ismet Jashari Kumanova|||351|2ly|o
+Hostel URA|ah|||Rexhai Surroi 34|||35n|2m4|o
+Hotel "Abi"|h||||||37c|2k8|o
+Hotel Albes|h||||||3k6|2x2|o
+Hotel Alvida|h||||||368|2jg|o
+Hotel Arxhena|h||||||19w|2ee|o
+Hotel Estrada|h||||||3ts|339|o
+Hotel In Time|h||||||365|2l6|o
+Hotel In Time|h||||||35v|2km|o
+Hotel Kristal Palace|h||||20000||3hc|2cx|o
+Hotel MEKA|h||||||20q|1yi|o
+Hotel Nafron|h||||||3gi|2g0|o
+Hotel OFERTA De Luxe|h|||107|20000||3f0|2bb|o
+Hotel Park Plaza|h||||||4m7|1y4|o
+Hotel Pavaresia|h||||||39t|2pf|o
+Hotel Restaurant Mulliri me Erë|h||||||3o2|1gz|o
+Hotel Xhema|h||||||3aw|2qy|o
+Hyska Palace|h||||||3f8|2r3|o
+Jelicë|h||||||13b|265|o
+Joana|h||||||37m|2nn|o
+Kaçinari|h||||||35i|2m6|o
+Kosova-4|h||||||3z7|1em|o
+Kucica-Silojca|ah||||||1w9|2bq|o
+L'Hotel|h|||Pal Paluca|||35b|2m4|o
+Lakeside Hotel|h||||||2t2|19t|o
+Lika - A|h||||||45k|2h1|o
+Luxory Royal|h||||||3ex|2ss|o
+Monarch Boutique Hotel|h|||Adem Jashari|||35x|2n0|o
+Motel "Paris"|mo|||Sadik Rexha|20000||38z|2im|o
+Motel Dasho|mo|||kurtoica-groot|||147|22e|o
+Motel Piknik|mo||||||3n3|2z5|o
+My Hotel|h|||Adem Jashari 110|20000||36n|2mu|o
+Nam|h||||||35n|2mh|o
+ODA GuestHouse|ah|||Nuri Serifi Nenkala|||35j|2nf|o
+Premium Park|h|||Ekrem Rexha|20000||369|2im|o
+Prizren City Hostel|ah|||Iliaz Kuka 66|20000||35e|2lb|o
+Prizreni|h||||||35m|2mz|o
+Rio|h||||||354|2lv|o
+Saray|h||||||361|2mm|o
+Shenoll House|h||||||34r|2k9|o
+Trimi Adventure|h||||||35g|2nm|o
+Unum Events|h||||||4j6|1tl|o
+Venisi|h||||||35i|2m1|o
+Zani Hostel|ah||||||363|2k8|o
+Appartement touristique (nom non renseigné)|ap|||Mujo Ulqinaku 4|||3ar|2hk|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||3ci|2im|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1h3|2cv|mo
+Banesa e Ylber Shabani|ap||||||38n|2k0|mo
+Blerim Naim Krasniqi|ap|||Bajram Shala|20000||377|2d8|mo
+Bojaxhiu|ap|||Nënë Tereza|22000||2a5|1wb|mo
+Burak|ap||||||3d8|2rv|mo
+Dini|ap||||||3a6|2g9|mo
+Hôtel (nom non renseigné)|h||||||3ji|2wx|mo
+Hôtel (nom non renseigné)|h||||||3b2|2qw|mo
+Hôtel (nom non renseigné)|h||||||3fk|2a8|mo
+Hôtel (nom non renseigné)|h||||||3gr|2id|mo
+Motel (nom non renseigné)|mo|||Ahmet Krasniqi|||37m|2ot|mo
+Paqa prizeren|ap||||||35s|2lg|mo
+Prend Ndue Prenkaj|ap||||||3o1|1op|mo
+Rruga Shehu|ch||||||2ws|21d|mo
+Silojca|ch||||||1w7|2bs|mo
+Tekno Trade|ap||||||399|2hp|mo
+qimi qimi|ap||||||2e4|2kp|mo
+tekno trade magacin|ap||||||37k|2gk|mo
+@xk_gjakove|42.1|20.3|xk|Gjakovë
+Miguna|h||42|Adem Jashari|||276|124|o
+Hotel Jakova|h|3|19|Migjeni 50|50000||23p|12k|o
+Conti|h||6||||22f|11j|o
+Hostel F|ah||3|Ismail Efendiu 4|50000||25e|z0|o
+12|h||||||26p|102|o
+Amsterdam|h||||||28e|124|o
+Ari|h||||||23u|12j|o
+Ari|h||||||25t|zb|o
+Besnik Bardhi Niki|mh||||50000||23w|108|o
+Bujtina 1897 GH|mh||||||26n|ya|o
+Esra Palace|h|||Uçk 458|||29t|2mc|o
+Gegë|mo||||||263|z7|o
+Guesthouse Bujtina Zhaveli|mh||||||26o|y1|o
+Guri i Zi|mo||||||3dj|20y|o
+Hill Premium|h||||||2a9|vs|o
+Hotel Kosova|h||||||1wz|22d|o
+Hotel La Villa|h|||Nikollë Kaçorri|50000||212|y7|o
+Hotel Pashtriku|h||||||26t|zs|o
+Hotel President|h|||Veslli Klark|50000||28x|131|o
+Hotel Roma|h|||Tirana|||25g|13f|o
+Hotel Çarshia e Jupave|h|||Ismail Qemali 9|50000||269|ze|o
+JAHA Motel|mo||||||2az|2mw|o
+Kulla Dula|ah||||||24d|110|o
+Kulla e Sahatit|h||||||261|zh|o
+Metropol|h||||||294|ym|o
+Motel|h||||||2ch|uw|o
+Motel Drini|mo||||||3do|219|o
+Niki-S Group|mo|2|||||2bl|12l|o
+Noir|h|||Ganimete Tërbeshi 7|||24w|10r|o
+Qarshia e Jupave|h||||||26a|ze|o
+SWISS Hotel|h|||Rahovec 139|||202|24o|o
+Saraç-hane|mh||||||25n|za|o
+Shqip|h||||||25u|z8|o
+Villa Doni|mo||||||23q|14g|o
+Appartement touristique (nom non renseigné)|ap||||||261|10r|mo
+Appartement touristique (nom non renseigné)|ap||||||1m7|145|mo
+Appartement touristique (nom non renseigné)|ap||||||1ap|1f0|mo
+Besnik Bardhi|ap||||50000||23w|108|mo
+Dina T|ap||||||226|2cr|mo
+Hajdar Dem Gashi|ap|||Binak Gashi|||3c3|2h9|mo
+Hamdi Morina|ap|||Ahmet Gashi|||3eg|2cd|mo
+Hysen Isni Gashi|ap|||Çaush Morina|||3eg|2bk|mo
+Hôtel (nom non renseigné)|h||||||29m|zy|mo
+Hôtel (nom non renseigné)|h||||||25v|z8|mo
+Lirim Berisha|ap|||Bedri Berisha|||3f2|26g|mo
+Pandora|ap|||Marin Barleti 94|50000||26q|116|mo
+Qamil Abaz Berisha|ap|||Ramiz e Musli Berisha|||3c1|2dh|mo
+Qamil Hysen Berisha|ap|||Ramiz e Musli Berisha|||3cb|2c9|mo
+Qerkin Selim Gashi|ap|||Agim Gashi|||3dw|2ga|mo
+Teqeja e Halvetive-Shejh Ali Lala|ap|||Gjergj Fishta 46|50000||23u|14w|mo
+Zemrak Morina|ap|||Ahmet Gashi|||3ee|2cb|mo
+Zona|ap||||||3dt|2c3|mo
+liqeni radoniqit|ap||||||2po|yp|mo
+@xk_gjilan|42.3|21.1|xk|Gjilan
+Redon Mahmuti|h|5|5|Reshat Ymeri No Number|60000||1ag|2vg|o
+Ada Residence|mh||||||1mx|3da|o
+Demi|h|||Hamdi Kurteshi 2|60000||18z|2xr|o
+Demolli|ah||||||2sq|2ya|o
+Fatmit Ajeti shtepi|mh||||14000||1fv|10u|o
+Halili|mh||||||1bq|1r5|o
+Hotel Astoria|h||||||14h|2rs|o
+Hotel Jehona|h|||Fergim Agani|||23w|3oo|o
+Motel Evropa 2002|mo||||||1ha|369|o
+Pajaziti|mh||||60000||169|2yv|o
+Pali Krasniqi|mh|||Ahmet Delia 128|60000||16g|2ye|o
+Shpia e PN Xifit|mh|||Heset Lekaj|||1cl|sx|o
+Shpia e Xifit|mh||||||1cm|sw|o
+Shpia e Xixit|mh||||||1cq|t2|o
+Shtepia e Drinit|mh||||||1jc|2bh|o
+VIP Motel|mo||||||14o|2s3|o
+Villa Kalaja|mh||||||2go|2dc|o
+White|mo||||||13x|2rt|o
+Zijadin Mustafa|mh||||||1ak|38y|o
+vriqec|mh|||Zahiri 55|606001||2k6|4p9|o
+Villa Dielli Gadish|ap||1|Shqipet e Malit Gadish|60000||1ac|1uk|mo
+Appartement touristique (nom non renseigné)|ap||||||182|2y3|mo
+Arbnor Kurllufuzi|ap||||||1b8|2pk|mo
+Avni Hoxha|ap|||Xhavit Ajvazi 3/8|60000||18c|2up|mo
+Binazi|ap||||||14s|2w2|mo
+Chalet (nom non renseigné)|ch||||||1zn|2n4|mo
+Chalet (nom non renseigné)|ch||||||1xt|2o6|mo
+Chalet (nom non renseigné)|ch||||||1yz|2nt|mo
+Egzon Huruglica|ap|||Hoxhë Lipovica 21|6000||14r|2ur|mo
+HafizLisocka|ap||||||2q5|495|mo
+Hôtel (nom non renseigné)|h||||||18j|2u5|mo
+Hôtel (nom non renseigné)|h||||||14f|2rq|mo
+Ilir's house|ap|||Karl Topia 15|60000||1dh|2ta|mo
+Ilmije Rexhepi home|ap|||Memet Aga|60000||102|3qo|mo
+LisockaHafiz|ap||||||2q5|495|mo
+Malishevë|ap|||Adem Salihu|60000||16u|34j|mo
+Motel (nom non renseigné)|mo||||||1sz|22l|mo
+Motel (nom non renseigné)|mo||||||1e4|2p1|mo
+Shtepia|ap|||Isuf Kiki|60000||1ax|2u2|mo
+Xhema|ch||||||1zs|2ne|mo
+Zahiri Family|ap|||Vëllezrit Frashëri 77|60000||1bz|2sx|mo
+fluidi|ap||||||x2|2vk|mo
+shpi malishev te shkolla|ap||||||16v|34p|mo
+@xk_prishtina|42.5|21.0|xk|Prishtina
+City Inn|h||18|Fazli Greiçevci 55|10000||19j|190|o
+Moonlıght Hostel|ah||5|Mustafë Hoxha 34|10000||19a|1b8|o
+The White Tree|ah||5|Mujo Ulqinaku 59|10000||17m|171|o
+City Center Apartment|ah||2|Pashko Vasa 61|10000||17s|16y|o
+Ador Hotel|h|||Ferid Curri 10000|10000||18c|12z|o
+Bus Station Hostel|ah||||||155|160|o
+Derand Hotel|h|5||Bekim Fehmiu|||179|163|o
+GOT Prishtina Hostel|ah||||||192|1bi|o
+Grand Boutique Hotel|h||||||17p|16y|o
+Hotel Nartel|h||||||15a|15n|o
+Hotel Plaza|h||||||17x|171|o
+Hotel Prishtina|h|||Pashko Vasa 20|10000||17x|173|o
+Hotel Real|h||||||17z|178|o
+Hotel Royal|h|||Pashko Vasa 03|||17z|17h|o
+Hotel Silver|h|||Nazim Gafurri|||1a3|1ew|o
+Moon hostel|ah|||22|||17g|19s|o
+Moonlıght Hostel|ah|||Mustafë Hoxha 34|||19l|1bq|o
+Motel Donarti|h||||||16m|16w|o
+Nomad|ah||||||15x|15o|o
+Nënë Terezës|ah|||Sejdi Kryeziu 41|10000||17u|17t|o
+Ruby|h||||||16z|1ai|o
+Tuba|ah|||Edmond Hoxha|||16y|1ag|o
+hostelprishtina|ah||||||19j|192|o
+Banesat e Tregtis(Lakrisht)|ap|||Bekim Fehmiu|||17f|15j|mo
+HafizDemi|ap||||||1ab|1g4|mo
+Hôtel (nom non renseigné)|h||||||185|180|mo
+Naim Zenel Cakolli|ap|||Xhemali Berisha|||18v|1cy|mo
+Noxh1’s house|ap|||Uçk A2|10000||19v|18h|mo
+Panda T Objekti|ap|||Ferid Curri|||18c|137|mo
+Prishtina Stars, Kalabri|ap|||Fatime Sokoli 100|10000||144|14t|mo
+Shtepia|ap||||||1ab|1g4|mo
+Soho Apartments|ap|||Rene Dekarti 06|10000||17t|19z|mo
+cpf items|ap||||||16v|1aj|mo
+@xk_mitrovica|42.7|20.5|xk|MItrovica
+Bb|h||||||1ib|2tp|o
+Dy Luan|h||||||1qd|1dv|o
+Familja TAHIRI|mh||||||1ed|2sx|o
+Hotel Ador|h||||||1hr|2sh|o
+Hotel Dardani|h||||||1br|312|o
+Hotel Dodona|h||||||1yz|3ut|o
+Hotel North City|h||||||1i0|2t8|o
+Hotel Palace & SPA|h||||||1c3|31a|o
+Hotel Park|h|2|||||1cm|2tg|o
+Hotel Trepça|h||||||1fu|2xw|o
+Hotel Trojka|h||||||1lm|2mp|o
+Mitromont|mo||||||1gn|2wx|o
+Motel Egzoni|mo|||Mbreti Agron|40000||1bf|311|o
+Motel Genti|mo||||||1dg|2tn|o
+Motel Jaffa|mo||||||1de|2to|o
+Motel Mitrovica|mo||||||1ga|2ue|o
+Motel NITI|mo|||Motel Niti|40000||1bs|31g|o
+Rajska banja|h||||||23x|26l|o
+Xhamia e Çabrës|mh||||||1kb|23j|o
+Xhyli Home|mh||||||1o7|33b|o
+A6|ap|||Evlia Çelebi 14|40000||1gn|2ux|mo
+Dakaj Residence|ap||||||1f0|2t5|mo
+Familja GJOSHAJ|ap|||Muje Krasniqi|||1ee|2sm|mo
+Hôtel (nom non renseigné)|h||||||1ls|1kj|mo
+Latif Osmani|ap|||Mbreti Agron 95|||19x|344|mo
+Motel (nom non renseigné)|mo||||||1pq|1ef|mo
+Peci Resident|ap||||||1h5|2w1|mo
+Shtepia|ap||||||19a|3e2|mo
+Shtëpia e Kenit|ap|||Merije Shllaku|40000||1gu|2vm|mo
+Te Xhaxhi|ap||||||1kn|23x|mo
+adi rahov|ap||||||1p6|2z5|mo
+terminal mitrovica|ap||||||1i9|2vo|mo
+universe kosove|ap||||||1gk|2v3|mo
+@xk_gjurakoc|42.4|20.3|xk|Gjurakoc
+Art-Nis|h||20|Dëshmorët e Kombit 1|31020||2ip|1cn|o
+Hotel Galateo|h||||||1jy|25a|o
+Hotel Nora|h||||||1hm|22a|o
+Hotel Park|h|||Dëshmorët e Kombit|||2io|1cm|o
+Motel Benita|mo||||||1gl|26m|o
+Motel Pisha|mo||||||1ti|208|o
+Ton Mataj|mh||||||1mv|2ap|o
+kopiliq|mh||||||2hn|31y|o
+sharan|ah||||||2du|2ti|o
+Besnik Hoti|ap||||||1gc|23z|mo
+Engjell Gjinaj|ap|||Bekim Fehmiu|||1p8|2bb|mo
+Fidanishtja Arbri|ch||||||23o|1iy|mo
+Halil Morina|ap||||||1f2|29e|mo
+Hysen Kalludra|ap|||4 Prilli|||1gp|26l|mo
+Labinot Gashi|ap|||Ramiz Gashi|||153|2h7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e4|369|mo
+Market Bubreci|ap||||||1ky|285|mo
+Mhill Qeta|ap|||Çajupi|||282|268|mo
+Qamil Smajl Gashi|ap||||||151|2h7|mo
+Qerim Smajl Gashi|ap|||Ramiz Gashi|||153|2gy|mo
+Sali Bajram Gashi|ap|||Ramiz Gashi|||158|2go|mo
+Sami Gashi|ap|||Ramiz Gashi|||159|2gq|mo
+@xk_prevalle|42.0|20.8|xk|Prevallë
+Motel Lovac|h||12||||1um|1pp|o
+Abi Green Hotel|h||||||1ed|vz|o
+Brezovica Hotel & Spa|h||||||1jn|1mh|o
+Hotel Breza|h|||Nemanjiča 46|||1pv|1kp|o
+Hotel Molika Brezovicë|h||||||1ei|1t6|o
+Hotel Narcis|h||||||1pq|1k9|o
+Hotel Partizan|h||||||1ep|1ss|o
+Hotel ROK|h||||||1pl|1kp|o
+Hotel Restaurant STAR|h||||||1di|vz|o
+Hotel Sharri|h|||Prizren-Doganaj|||1e5|xf|o
+Karpa Motel Restaurant|h||||||1v1|1pj|o
+Kompleksi Turistik Galaktika|mh||||||1cm|192|o
+Krojet Restaurant Hotel|h||||||1bm|19h|o
+Sharra|mo||||||1c7|195|o
+Woodland Hotel|h||||||1ea|1sm|o
+Yjet e Sharrit|h||||||1dh|187|o
+Jaha Residence|ap||||||1dc|18x|mo
+Prevalla Sunset Apartments|ap|||Karafili i Gurit 34|||1da|191|mo
+Vila Deja Vu|ap|||Rruga e Brezovicës|||1kt|1m7|mo
+Villa Doni|ap||||||1j7|1nh|mo
+Villa GASHI|ap||||||1hv|1n2|mo
+@xk_miradieposhtme|42.4|20.7|xk|Miradi e Poshtme
+Best Western Hotel Galla|h|||Aeroporti|10070||1fg|2j0|o
+Fly Inn|h|||Rruga e Pejës 826|||1l9|2p2|o
+Holiday Resort|h||||||1im|2cl|o
+Hotel ANA|h||||||1j7|2cy|o
+Hotel Ana Princess|h||||||1i0|1r3|o
+La Suisse Hotel|h||||||1ip|2bx|o
+Motel Pisha|mo||||||1i2|281|o
+Motel „Sllatina“|h|||Rruga e Pejës 942|||1jq|2kq|o
+Naser Sahiti House|mh|||Agron Mehmeti|||1oj|1ep|o
+Paris Villa & Motel|h|||Rruga e Pejës|||1nw|2vr|o
+Royal Villa & Motel|h|||Rruga e Pejës|||1nx|2vt|o
+Appartement touristique (nom non renseigné)|ap||||||1q0|1gf|mo
+Blenart Shala|ap|||Rr.Rrustem Shala|||1h6|1is|mo
+Motel (nom non renseigné)|mo||||||1pc|2yd|mo
+Motel (nom non renseigné)|mo||||||1jw|2jh|mo
+Naser Sahiti|ap||||||1p5|1dh|mo
+Villa DACI|ap|||Kulla Gerguri|12060||1pw|2gg|mo
+ardit|ap||||||1sb|1l7|mo
+market 10|ap||||||1pf|1ho|mo
+@xk_vushtrri|42.6|20.8|xk|Vushtrri
+Dajt|mh||||||1os|1bo|o
+Hotel Iliria|h||||||2bz|36c|o
+Hotel Kalaja|h|||Tahir Sinani|42000||1oo|1el|o
+Auberge de jeunesse (nom non renseigné)|ah||||||28g|1r4|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||2hf|2wg|mo
+Hôtel (nom non renseigné)|h||||||2bu|33b|mo
+Kompleksi “Malsia”|ap||||||2dl|30x|mo
+Laberion|ap||||||26r|2xx|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j7|21t|mo
+Te Haxhia|ap|||Zahir Pajaziti 770|11000||2bj|31q|mo
+lebrion|ap||||||26e|2zi|mo
+mendere terminal dupka|ap||||||2lj|3dm|mo
+@xk_ferizajkacanik|42.2|20.9|xk|Ferizaj-Kacanik
+AS Motel|mo||40||||1f9|1sa|o
+Motel "Ikonna"|mo||10|Komandant Zefi|||sv|2d1|o
+Baci|mo||||||1bc|1dr|o
+Harea|mo||||||10b|2b7|o
+Infinit Villa & Motel|mo|||Magjistralja Ferizaj - Kaqanik|70000||14y|28h|o
+Market|mo||||||18r|216|o
+Mondial|h||||||tl|2d2|o
+Motel Fati Ferizaj|mo|||Hasan Prishtina|70000||1jb|1zt|o
+Disisis|ap||||||19s|23x|mo
+Dpz Fejza|ch|||Epopeja e Jezercit 17|70000||1b0|1vt|mo
+fictoria terminal|ap||||||1h5|1z1|mo
+@xk_lapljeselo|42.3|21.0|xk|Laplje Selo
+Hotel Arbëri|h||||||1p4|11v|o
+Hotel Ulpiana|h||||||29l|1gz|o
+Motel Delphin|mo||||10500||275|11g|o
+Motel Lindi|mo||||||1za|12v|o
+Kosharja Model|ap|||Hasan Prishtina|||1bf|1d6|mo
+Motel (nom non renseigné)|mo||||||257|10h|mo
+Motel (nom non renseigné)|mo||||||20k|10g|mo
+Motel (nom non renseigné)|mo||||||24q|10a|mo
+Motel (nom non renseigné)|mo||||||21w|118|mo
+Motel (nom non renseigné)|mo||||||1za|132|mo
+sv filter|ap||||||1n2|1a0|mo
+@xk_buzhale|42.2|20.6|xk|Buzhalë
+Hotel Solid|h||||||1bg|24o|o
+Motel Celi|mo|||Brigada 123|23000||19w|1tl|o
+Motel Villa Deluxe|mo||||||25g|z7|o
+Salla Dasmash BIMI 3|h||||||25t|zh|o
+Shpia|mh||||||18q|1t3|o
+Villa Panorama|mh||||||130|2g8|o
+Maison d'hôtes (nom non renseigné)|mh|||Rrahman Tafa 137|72000||1xr|2ts|mo
+Shtepia|ap||||||1u9|3di|mo
+Villa n' Mal|ch||||||1b5|3ee|mo
+foto stili|ap||||||2dp|1mr|mo
+@xk_kuqishte|42.5|19.9|xk|Kuqishte
+Hotel/Restaurant Guri i Kuq|h|||Neqinati|||1f7|1el|o
+Villat n'Pisha|mh||||||1hj|1c3|o
+Fisi Resort|ch||||||1ij|1cw|mo
+Vila Oxygen|ch||||||1h1|1ca|mo
+Villa Horizon|ch|||Gjon Vukli 1|30000||1h4|1ce|mo
+Villa Liqenat|ch||||||1eu|1f2|mo
+Villa Route Rugove|ap|||Neqinati|||1ey|1fd|mo
+Villat Ioni|ch||||||1h3|1cl|mo
+Villat Rugova|ch||||||1hv|1cp|mo
+n’Kullë|ch||||||1h7|1cd|mo
+@xk_decan|42.4|20.1|xk|Decan
+Ali M. Cacaj|mh|||Demostratave 18|51000||13k|1hf|o
+Hotel Eliza|h||||||16z|1gm|o
+Hotel Elza|h||||||16p|1h3|o
+Hotel Swiss|h|||Luan Haradinaj|30000||13p|1gb|o
+Kalaja e Deçanit|h||||||1c2|sq|o
+Kulla Mazrekaj|mh||||||vf|1ic|o
+Artan Iberhysa|ap|||Mehmet Uka 65|51000||12c|1hd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rruga Blerim Balaj 9|51000||1a8|1h9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Demostratave|||13k|1hf|mo
+@xk_istog|42.5|20.3|xk|Istog
+Hotel Shala|h||||||15y|su|o
+Hotel Trofta|h|||Bajram Gashi 63|31000||260|1eo|o
+Sheraton|h|||Lidhja e Pejës|31010||1no|121|o
+Thana|mo||||||tj|1nx|o
+Vranina|mo||||||132|y3|o
+Maison d'hôtes (nom non renseigné)|mh||||||25u|1eh|mo
+Motel (nom non renseigné)|mo||||||25m|1sz|mo
+istogi restaurant freskia|ap||||||27v|1g4|mo
+@xk_banjeistog|42.6|20.2|xk|Banjë/Istog
+Denisi Motel and Restaurant|mo||||||vv|1la|o
+Hotel Kosovapark|h||||||xk|1f0|o
+Hotel Onix|h||||||y1|1gi|o
+Hotel Onix|h|||Rilindja Kombëtare 42|31010||zi|1gk|o
+Leoniti|h|5||Iliria 22|31010||yr|1h0|o
+Musa Haxhiu|mh||||||to|1ah|o
+Sharaz|h|||Lidhja e Prizrenit 822|||vu|1hf|o
+Shpija e Vale’s|mh||||||16i|124|o
+@xk_milishevc|42.5|20.0|xk|Milishevc
+Kulla Guesthouse|mh||14||51000||133|15m|o
+Bujtina Lojza|mh||||||11w|126|o
+Chalet Rrusta Guesthouse|mh||||||12y|152|o
+Roshkodoli|mh||||||111|t4|o
+Rustica guesthouse|mh||||||12x|15j|o
+Appartement touristique (nom non renseigné)|ap||||||12x|151|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10q|so|mo
+@xk_bogepeje|42.6|19.9|xk|Boge, Peje
+Villa Vukli|mh||3|Halil Nikaj 124|30000||12m|16v|o
+Bora|mh|||Boge|30000||12s|171|o
+Bujtinë n'shpat|mh||||||130|17k|o
+Gafurri|mh|||Boge|30000||zt|13g|o
+Pushimorja "Shpella e Madhe"|h||||||129|18d|o
+Rugova Relax|mh|||Boge|30000||109|184|o
+Vila Kodra|mh||||||12v|17h|o
+@xk_reznik|42.5|20.6|xk|Reznik
+(villa kaproll)|mh||||||1cf|1gr|o
+Elite Homes|h|||Str Ilirida 1|10000||28x|2du|o
+Shpia e Babës|mh|||Naser Lani 51|40000||1tn|19r|o
+Villa Relax|mo||||||1my|1oc|o
+Bahri pronaj|ap|||Mustafë Hoxha 24|42000||27o|36c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gh|1kb|mo
+Oda e mustafagve|ch|||Rilindaja|||24x|2uf|mo
+@xk_fushekosove|42.5|20.9|xk|Fushë Kosovë
+Baci Hotel|h||||||13z|1p9|o
+Hotel "Kosvegas"|h||||||11p|1fj|o
+Hotel Sonoma|h|||Nënë Tereza|12000||12p|1j2|o
+Semitronix Hotel Prishtina|h|4|||||13p|1mh|o
+Model Slovenia objekti 16|ap|||Hyzri Talla|12000||12x|1ky|mo
+altupharma|ap||||||zy|1lh|mo
+pent house VITIA|ap|||Dardania|10000||13q|1m2|mo
+@xk_cagllaviceprishtine|42.5|21.0|xk|Çagllavicë (Prishtinë)
+Elite Homes|h|||Ilirida 1|10000||xi|12s|o
+EliteHomes|mh|||Ilirida 1|10000||xi|12s|o
+Folea Jonë (Marigona|mh|||Malo Gami|||xk|13l|o
+Gracanica Hotel|h||||||rw|1fx|o
+Hot Briliant|h|||Hajvali|||w4|1aq|o
+Hotel ERA|h|||Lagjja NIC Veternik|10000||xs|15i|o
+Qendresa Airbnb Apartments|ap|||Gjon Nikollë Kazazi 6|10100||yl|14m|mo
+@xk_pristina|42.5|21.0|xk|Pristina
+Urban Boutique Hotel Prishtina|h||5|Luan Çelaj 5|10010||1bh|1b4|o
+Defrim Byqmeti|mh||||||1cb|1b1|o
+Panoramic|mh|||Rexhep Shema 2|10000||1am|1cl|o
+Stay Ok Prishtina|h|||Xhavit Haziri 10|10000||1bi|1az|o
+D & B’s house|ap|||Haxhi Zeka|||1ef|1jf|mo
+Rezidenca Gashi|ap|||Nasijet Selimi 8|10010||1dy|1cj|mo
+@xk_kacanik|42.0|21.0|xk|Kaçanik
+Hotel Hiking|h||||||1t6|1yr|o
+Luma|mo||||||1a1|1g2|o
+Motel Kalaja|mo|||Agim Bajrami 52|71000||1rb|1z5|o
+Villa “Guri i zi” - 1|ah||||||1pk|233|o
+Villa “Guri i zi” - 2|ah||||||1pm|22z|o
+Motel (nom non renseigné)|mo||||||194|22z|mo
+@xk_alicukaj|42.6|19.9|xk|Ali Cukaj
+Cukaj|mh||||||tr|16l|o
+Kujtim Ibraj|mh||||30000||tq|162|o
+Shkambi A Resort|mh|||Sadri Selimaj 1|30000||u2|14m|o
+Villat Alaska|mh||||30000||tn|15z|o
+Shpia e xhonit|ap||||||uk|13i|mo
+@xk_marigona|42.3|20.8|xk|Marigona
+Four Points by Sheraton|h|5||California 52|||272|2dr|o
+Shpia e Argjentit|mh|||Avdyl Llugiqi 12|||1u4|1wp|o
+Shpija e Argjentit|mh|||Avdyl Llugiqi 12|||1u4|1wp|o
+Appartement touristique (nom non renseigné)|ap||||||1jg|14f|mo
+@xk_cagllavice|42.4|21.0|xk|Çagllavicë
+Casablanca Motel|mo||||||1mg|13e|o
+CedarTREE Prishtina|h||||||1ii|100|o
+Emerald Hotel|h||||||1kp|10b|o
+Motel (nom non renseigné)|mo||||||1lv|131|mo
+@xk_boge|42.6|19.9|xk|Boge
+Burri|mo|||Boge|30000||137|16p|o
+Familja Isuf Haxhijaj|mh|||Rr. Hazir Smajli|||147|14i|o
+Ke Luani|h|||Boge|30000||135|16k|o
+Motel & Villa Roli|mh||||||139|16r|o
+@xk_bakshi|42.5|20.9|xk|Bakshi
+Hotel Arena|h||15|Zahir Pajaziti 193|10000||1rz|1k8|o
+Asimi|mh||||10000||1nr|1sl|o
+dita e flamurit|ap|||Dita e Flamurit|||1g3|1i1|mo
+@xk_junik|42.4|19.9|xk|Junik
+Guest House Tofaj|mh||4||51050||14p|1mb|o
+Aris GuestHouse|mh||||||1j4|1kj|o
+Bjeshkët e Belegut|mh||||||1hj|1ir|o
+@xk_kacanikivjeter|42.1|21.1|xk|Kaçanik i Vjetër
+Mani|mo||||||1h9|ut|o
+Hôtel (nom non renseigné)|h|||Doda 9|71000||1iz|ui|mo
+swiss product|ap||||||1pu|1zv|mo
+@xk_rugovepeje|42.5|20.0|xk|Rugove, Peje
+Peace Guest House|mh||||||1lb|wy|o
+Shqiponja|mh|||Drelaj|30000||1le|x0|o
+Villa Mali|mh||||||1i7|w6|o
+@xk_drelaj|42.6|20.0|xk|Drelaj
+Guesthouse Konaku i Malësorit|mh||4|86|30000||tx|x8|o
+Bujtin Kaçaku|mh|||Lakë Pepa 48|30000||ue|xl|o
+@xk_joshanicestankaj|42.6|19.9|xk|Joshanicë / Stankaj
+Hotel Kulla e Rugovasit|h|||Jeton Kurtaj|30000||11k|143|o
+@xk_verbican|42.1|20.6|xk|Vërbiçan
+Nehat|ch||||20000||tc|1fw|mo

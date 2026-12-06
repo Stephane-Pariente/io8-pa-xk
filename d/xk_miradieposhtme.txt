@@ -1,0 +1,20 @@
+@xk_miradieposhtme|42.4|20.7|xk|Miradi e Poshtme
+Best Western Hotel Galla|h|||Aeroporti|10070||1fg|2j0|o
+Fly Inn|h|||Rruga e Pejës 826|||1l9|2p2|o
+Holiday Resort|h||||||1im|2cl|o
+Hotel ANA|h||||||1j7|2cy|o
+Hotel Ana Princess|h||||||1i0|1r3|o
+La Suisse Hotel|h||||||1ip|2bx|o
+Motel Pisha|mo||||||1i2|281|o
+Motel „Sllatina“|h|||Rruga e Pejës 942|||1jq|2kq|o
+Naser Sahiti House|mh|||Agron Mehmeti|||1oj|1ep|o
+Paris Villa & Motel|h|||Rruga e Pejës|||1nw|2vr|o
+Royal Villa & Motel|h|||Rruga e Pejës|||1nx|2vt|o
+Appartement touristique (nom non renseigné)|ap||||||1q0|1gf|mo
+Blenart Shala|ap|||Rr.Rrustem Shala|||1h6|1is|mo
+Motel (nom non renseigné)|mo||||||1pc|2yd|mo
+Motel (nom non renseigné)|mo||||||1jw|2jh|mo
+Naser Sahiti|ap||||||1p5|1dh|mo
+Villa DACI|ap|||Kulla Gerguri|12060||1pw|2gg|mo
+ardit|ap||||||1sb|1l7|mo
+market 10|ap||||||1pf|1ho|mo

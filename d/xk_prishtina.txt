@@ -1,0 +1,34 @@
+@xk_prishtina|42.5|21.0|xk|Prishtina
+City Inn|h||18|Fazli Greiçevci 55|10000||19j|190|o
+Moonlıght Hostel|ah||5|Mustafë Hoxha 34|10000||19a|1b8|o
+The White Tree|ah||5|Mujo Ulqinaku 59|10000||17m|171|o
+City Center Apartment|ah||2|Pashko Vasa 61|10000||17s|16y|o
+Ador Hotel|h|||Ferid Curri 10000|10000||18c|12z|o
+Bus Station Hostel|ah||||||155|160|o
+Derand Hotel|h|5||Bekim Fehmiu|||179|163|o
+GOT Prishtina Hostel|ah||||||192|1bi|o
+Grand Boutique Hotel|h||||||17p|16y|o
+Hotel Nartel|h||||||15a|15n|o
+Hotel Plaza|h||||||17x|171|o
+Hotel Prishtina|h|||Pashko Vasa 20|10000||17x|173|o
+Hotel Real|h||||||17z|178|o
+Hotel Royal|h|||Pashko Vasa 03|||17z|17h|o
+Hotel Silver|h|||Nazim Gafurri|||1a3|1ew|o
+Moon hostel|ah|||22|||17g|19s|o
+Moonlıght Hostel|ah|||Mustafë Hoxha 34|||19l|1bq|o
+Motel Donarti|h||||||16m|16w|o
+Nomad|ah||||||15x|15o|o
+Nënë Terezës|ah|||Sejdi Kryeziu 41|10000||17u|17t|o
+Ruby|h||||||16z|1ai|o
+Tuba|ah|||Edmond Hoxha|||16y|1ag|o
+hostelprishtina|ah||||||19j|192|o
+Banesat e Tregtis(Lakrisht)|ap|||Bekim Fehmiu|||17f|15j|mo
+HafizDemi|ap||||||1ab|1g4|mo
+Hôtel (nom non renseigné)|h||||||185|180|mo
+Naim Zenel Cakolli|ap|||Xhemali Berisha|||18v|1cy|mo
+Noxh1’s house|ap|||Uçk A2|10000||19v|18h|mo
+Panda T Objekti|ap|||Ferid Curri|||18c|137|mo
+Prishtina Stars, Kalabri|ap|||Fatime Sokoli 100|10000||144|14t|mo
+Shtepia|ap||||||1ab|1g4|mo
+Soho Apartments|ap|||Rene Dekarti 06|10000||17t|19z|mo
+cpf items|ap||||||16v|1aj|mo

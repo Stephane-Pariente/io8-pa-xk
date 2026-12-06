@@ -1,0 +1,12 @@
+@xk_lapljeselo|42.3|21.0|xk|Laplje Selo
+Hotel Arbëri|h||||||1p4|11v|o
+Hotel Ulpiana|h||||||29l|1gz|o
+Motel Delphin|mo||||10500||275|11g|o
+Motel Lindi|mo||||||1za|12v|o
+Kosharja Model|ap|||Hasan Prishtina|||1bf|1d6|mo
+Motel (nom non renseigné)|mo||||||257|10h|mo
+Motel (nom non renseigné)|mo||||||20k|10g|mo
+Motel (nom non renseigné)|mo||||||24q|10a|mo
+Motel (nom non renseigné)|mo||||||21w|118|mo
+Motel (nom non renseigné)|mo||||||1za|132|mo
+sv filter|ap||||||1n2|1a0|mo

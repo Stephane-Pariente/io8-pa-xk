@@ -1,0 +1,44 @@
+@xk_gjilan|42.3|21.1|xk|Gjilan
+Redon Mahmuti|h|5|5|Reshat Ymeri No Number|60000||1ag|2vg|o
+Ada Residence|mh||||||1mx|3da|o
+Demi|h|||Hamdi Kurteshi 2|60000||18z|2xr|o
+Demolli|ah||||||2sq|2ya|o
+Fatmit Ajeti shtepi|mh||||14000||1fv|10u|o
+Halili|mh||||||1bq|1r5|o
+Hotel Astoria|h||||||14h|2rs|o
+Hotel Jehona|h|||Fergim Agani|||23w|3oo|o
+Motel Evropa 2002|mo||||||1ha|369|o
+Pajaziti|mh||||60000||169|2yv|o
+Pali Krasniqi|mh|||Ahmet Delia 128|60000||16g|2ye|o
+Shpia e PN Xifit|mh|||Heset Lekaj|||1cl|sx|o
+Shpia e Xifit|mh||||||1cm|sw|o
+Shpia e Xixit|mh||||||1cq|t2|o
+Shtepia e Drinit|mh||||||1jc|2bh|o
+VIP Motel|mo||||||14o|2s3|o
+Villa Kalaja|mh||||||2go|2dc|o
+White|mo||||||13x|2rt|o
+Zijadin Mustafa|mh||||||1ak|38y|o
+vriqec|mh|||Zahiri 55|606001||2k6|4p9|o
+Villa Dielli Gadish|ap||1|Shqipet e Malit Gadish|60000||1ac|1uk|mo
+Appartement touristique (nom non renseigné)|ap||||||182|2y3|mo
+Arbnor Kurllufuzi|ap||||||1b8|2pk|mo
+Avni Hoxha|ap|||Xhavit Ajvazi 3/8|60000||18c|2up|mo
+Binazi|ap||||||14s|2w2|mo
+Chalet (nom non renseigné)|ch||||||1zn|2n4|mo
+Chalet (nom non renseigné)|ch||||||1xt|2o6|mo
+Chalet (nom non renseigné)|ch||||||1yz|2nt|mo
+Egzon Huruglica|ap|||Hoxhë Lipovica 21|6000||14r|2ur|mo
+HafizLisocka|ap||||||2q5|495|mo
+Hôtel (nom non renseigné)|h||||||18j|2u5|mo
+Hôtel (nom non renseigné)|h||||||14f|2rq|mo
+Ilir's house|ap|||Karl Topia 15|60000||1dh|2ta|mo
+Ilmije Rexhepi home|ap|||Memet Aga|60000||102|3qo|mo
+LisockaHafiz|ap||||||2q5|495|mo
+Malishevë|ap|||Adem Salihu|60000||16u|34j|mo
+Motel (nom non renseigné)|mo||||||1sz|22l|mo
+Motel (nom non renseigné)|mo||||||1e4|2p1|mo
+Shtepia|ap|||Isuf Kiki|60000||1ax|2u2|mo
+Xhema|ch||||||1zs|2ne|mo
+Zahiri Family|ap|||Vëllezrit Frashëri 77|60000||1bz|2sx|mo
+fluidi|ap||||||x2|2vk|mo
+shpi malishev te shkolla|ap||||||16v|34p|mo

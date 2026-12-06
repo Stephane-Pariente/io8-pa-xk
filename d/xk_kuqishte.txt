@@ -1,0 +1,11 @@
+@xk_kuqishte|42.5|19.9|xk|Kuqishte
+Hotel/Restaurant Guri i Kuq|h|||Neqinati|||1f7|1el|o
+Villat n'Pisha|mh||||||1hj|1c3|o
+Fisi Resort|ch||||||1ij|1cw|mo
+Vila Oxygen|ch||||||1h1|1ca|mo
+Villa Horizon|ch|||Gjon Vukli 1|30000||1h4|1ce|mo
+Villa Liqenat|ch||||||1eu|1f2|mo
+Villa Route Rugove|ap|||Neqinati|||1ey|1fd|mo
+Villat Ioni|ch||||||1h3|1cl|mo
+Villat Rugova|ch||||||1hv|1cp|mo
+n’Kullë|ch||||||1h7|1cd|mo

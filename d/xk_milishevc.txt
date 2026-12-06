@@ -1,0 +1,8 @@
+@xk_milishevc|42.5|20.0|xk|Milishevc
+Kulla Guesthouse|mh||14||51000||133|15m|o
+Bujtina Lojza|mh||||||11w|126|o
+Chalet Rrusta Guesthouse|mh||||||12y|152|o
+Roshkodoli|mh||||||111|t4|o
+Rustica guesthouse|mh||||||12x|15j|o
+Appartement touristique (nom non renseigné)|ap||||||12x|151|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10q|so|mo

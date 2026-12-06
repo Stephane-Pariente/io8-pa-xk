@@ -1,0 +1,11 @@
+@xk_buzhale|42.2|20.6|xk|Buzhalë
+Hotel Solid|h||||||1bg|24o|o
+Motel Celi|mo|||Brigada 123|23000||19w|1tl|o
+Motel Villa Deluxe|mo||||||25g|z7|o
+Salla Dasmash BIMI 3|h||||||25t|zh|o
+Shpia|mh||||||18q|1t3|o
+Villa Panorama|mh||||||130|2g8|o
+Maison d'hôtes (nom non renseigné)|mh|||Rrahman Tafa 137|72000||1xr|2ts|mo
+Shtepia|ap||||||1u9|3di|mo
+Villa n' Mal|ch||||||1b5|3ee|mo
+foto stili|ap||||||2dp|1mr|mo

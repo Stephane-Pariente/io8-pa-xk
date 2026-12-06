@@ -1,0 +1,12 @@
+@xk_ferizajkacanik|42.2|20.9|xk|Ferizaj-Kacanik
+AS Motel|mo||40||||1f9|1sa|o
+Motel "Ikonna"|mo||10|Komandant Zefi|||sv|2d1|o
+Baci|mo||||||1bc|1dr|o
+Harea|mo||||||10b|2b7|o
+Infinit Villa & Motel|mo|||Magjistralja Ferizaj - Kaqanik|70000||14y|28h|o
+Market|mo||||||18r|216|o
+Mondial|h||||||tl|2d2|o
+Motel Fati Ferizaj|mo|||Hasan Prishtina|70000||1jb|1zt|o
+Disisis|ap||||||19s|23x|mo
+Dpz Fejza|ch|||Epopeja e Jezercit 17|70000||1b0|1vt|mo
+fictoria terminal|ap||||||1h5|1z1|mo
